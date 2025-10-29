@@ -1,0 +1,307 @@
+1. Robot framework is an open-source automation framework for acceptance testing.
+2. acceptance test-driven development(ATDD) and robot process automation(RPA)
+3. it provides a simple, tabular syntax how writing test cases in a language-neutral way, making it accessible to
+    both technical and non-technical users
+
+FEATURES:-
+
+1. KEYWORD-DRIVEN:-
+    Robot framework uses a keyword-driven approach where test cases are
+    written using keywords, making them easily. readable and understandable
+    by both technical and non-technical users.
+
+2. TEST DATA SYNTAX:-
+    Test cases in robot framework are written in a tabular format
+    using plain test.test data can be organized into tables using a
+    simple syntax, such a using pipes to separate columns.
+
+3. EXTENSIBLE ARCHITECTURE:-
+    Robot framework has a modular architecture, that allows easy integration with other
+    libraries and tools. it supports a wide range of libraries for various purposes, such
+    as selenium for web testing, appium fro mobile testing.
+
+4. CROSS - PLATFORM:-
+    it is a cross-platform framework, meaning it can run on various operating systems like
+    windows, macOS, linux
+
+5. BUILT-IN TEST LIBRARIES:-
+    Robot framework comes with rich setup built-in libraries
+    for tasks such as file operations, string manipulation, and HTTP
+    requests. these libraries provide reusable keywords that can be
+    in test cases
+
+6. PLUGIN ECOSYSTEM:-
+    There is a vibrant ecosystem of third-party libraries and plugins
+    available for robot framework, allowing users to extend its functionality
+    as per their requirements.
+
+7. REPORTS AND LOGS:-
+    Robot framework generates detailed reports and logs after
+    test execution, making it easy to analyze test results and
+    identify issues.
+
+
+CONCLUSION:-
+    1. Robot framework is an open source test automation framework
+        for acceptance testing and acceptance test-driven development.
+  
+    2. The test cases in Robot framework are based on keywords written
+        in tabular format, which makes it clear and readable and conveys
+        the right information about the intention of the test case.
+        ex:- to open browser, the keyword used is  "Open Browser"
+
+
+STEPS TO PERFORM.?
+
+1. install python
+2. install Pycharm IDE
+3. install selenium
+4. install RobotFramework
+5. install RobotFramework - Selenium Library
+
+STEPS TO CREATE A PROJECT..?
+1. create a project
+2. add the selenium library
+3. add the selenium robot framework
+4. write a test case
+5. define the setting
+6. define the keywords
+7. define variables
+8. define test case
+
+INSTALL THE PACKAGES:-
+
+goto file   -> settings -> project  -> click + symbol then add the packages
+1. selenium
+2. robotframework
+3. robotframework-selenium library
+
+then create a file called   test.robot
+
+when u want to open the amazon website:-
+"""
+
+*** Settings ***
+Library  SeleniumLibrary
+
+*** Variables ***
+
+
+*** Test Cases ***
+AmazonWebsite
+    Open Browser    https://www.amazon.com/     chrome
+    Sleep   5
+    Close Browser
+
+*** Keywords ***
+
+"""
+
+Run this file:-         robot folder name/filename
+                        robot automation/test.robot
+
+
+TEST SCRIPTS:-
+* Robot framework test scripts are text files with the  " .robot " or " .txt " extensions
+
+The four sections of basic Robot test scripts are:-
+1. Settings
+2. Variables
+3. Test Cases
+4. Keywords
+
+1. Settings:-
+* The settings sections used to import test libraries resources file and
+  variable file and to define metadata for test suites and test cases
+
+* It can be included in test case files and resource files.
+
+2. Variables:-
+* Variables are an integral feature of robot framework, and they can be used
+   in most places in test data.
+
+* In simple terms, if we have values that are consistently changing and are
+   used multiple times in different test cases, creating a variable helps. So in
+   case if our value changes in the future, we can just update the value in
+   one place and that will be reflected in all the test cases. the best use
+   case for using variables would be test data and locators.
+
+3. TEST CASES:-
+* Running a test with multiple data sets can be efficiency done using template keywords
+
+* By defining a test case template, you can easily iterate through different data sets
+  without duplicating test steps.
+
+* The main test case is composed of high-level keywords like- "Open Browser, Input Username,
+  Input Password, Click login Button, and verify successful login.
+
+4.KEYWORDS:-
+* Keywords as a single test step. just as a test is conceptually made up of many steps,
+   a robot test is made up of many keywords.
+
+* keywords are the foundation upon which all robot tests are built. There
+  are generic keywords provided by robot, and there are special-purpose keywords
+  that you can create yourself.
+
+* user-defined keywords helps us to group test steps under a single keyword. so instead
+  of writing multiple lines again and again, we can just cases using the same test steps.
+  it also helps in making the test cases  clutter-free and more readable, avoid writing
+  repetitive code, and also helps in code maintenance.
+
+""
+BASIC AND IMP KEYWORDS
+1. Being Web Test
+2. search for products
+3. select product from search Results
+4. Add product to cart.
+5. Being checkout
+6. End web test
+""
+
+there is 3 ways of to write login testcase:-
+
+1ST ONE IS:-
+*** Settings ***
+Documentation   TestDemonstration
+Library     SeleniumLibrary
+*** Variables ***
+
+*** Test Cases ***
+ElearningWebsite
+
+    Open Browser    https://demo.itlearn360.com/    Chrome
+    Maximize browser Window
+    set selenium implicit wait  10 seconds
+    Click Element   id:loginlabel
+    Input Text  id:user_login   Demo12
+    Input Text  name:pwd    Test123456
+    Click Element   name:wp-submit
+
+*** Keywords ***
+
+
+
+2ST ONE IS:-
+
+*** Settings ***
+Documentation  TestDemonstration
+Library  SeleniumLibrary
+
+*** Variables ***
+${url}  https://demo.itlearn360.com/
+${browser}  chrome
+${time}     10 seconds
+${user}     Demo12
+${pass}     Test123456
+*** Test Cases ***
+ElearningWebsite
+
+    Open Browser    ${url}    ${browser}
+    Maximize browser Window
+    set selenium implicit wait  ${time}
+    Click Element   id:loginlabel
+    Input Text  id:user_login   ${user}
+    Input Text  name:pwd    ${pass}
+    Click Element   name:wp-submit
+*** Keywords ***
+
+
+3RD ONE IS:-
+*** Settings ***
+Documentation  TestDemonstration
+Library  SeleniumLibrary
+
+
+*** Variables ***
+${url}  https://demo.itlearn360.com/
+${browser}  chrome
+${time}     10 seconds
+${user}     Demo12
+${pass}     Test123456
+*** Test Cases ***
+ElearningWebsite
+    Itlearn360 Login Code
+
+
+*** Keywords ***
+Itlearn360 Login Code
+
+    Open Browser    ${url}    ${browser}
+    Maximize browser Window
+    set selenium implicit wait  ${time}
+    Click Element   id:loginlabel
+    Input Text  id:user_login   ${user}
+    Input Text  name:pwd    ${pass}
+    Click Element   name:wp-submit
+""
+
+
+DIFFERENT TYPES OF LOCATORS IN ROBOT:-
+1. Id
+2. Name
+3. Xpath
+4. CSS
+5. linkText
+6. PartialLink Text
+
+
+HOW TO PARAMETERIZED THE TEST CASES IN ROBOT FRAMEWORKS
+*** Test Cases ***
+                        username    password
+Invalid username        Demo1234    Test12345
+Invalid password        Demo123     Test123456
+Invalid characters      abc@loka    abc8247521777
+
+LIKE AT A TIME MULTIPLE INVALID OR VALID TEST CASES ARE RUNNING.
+
+
+UNDERSTAND THE LOG AND REPORT AND SCREENSHOT FEATURE IN ROBOT FRAMEWORK
+
+go to report.html       ->open in   -> browser or firefox or edge
+
+here u will find test statistics and name and status or elapsed and start/end
+here go to login    here u will find test execution pass or fail everything is there
+
+
+
+ROBOT FRAMEWORK STRUCTURE.
+
+        TESTS
+            LOGIN
+                LOGIN_TEST.ROBOT
+                INVALID_LOG.ROBOT
+
+            CART
+                ADD_TO_CART.ROBOT
+
+            CHECKOUT
+                CHECKOUT_TEST.ROBOT
+
+        RESOURCE
+            KEYWORDS
+                LOGIN.ROBOT
+                CART_KEYWORD.ROBOT
+
+            VARIABLES
+                ENV_VARIABLE.ROBOT
+
+            LOCATORS
+                LOCATORS.ROBOT
+
+        LIBS
+            CUSTOM_LIBS.PY
+
+        RESULTS
+            LOGIN.HTML
+            REPORT.HTML
+            OUTPUT.XML
+
+        CONFIG
+            CONFIG.YAML
+
+        DRIVERS
+        RESOURCES.ROBOT
+        ROBOT.YAML
+        REQUIREMENT.TXT
+        README.MD
+

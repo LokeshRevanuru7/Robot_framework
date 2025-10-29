@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.10.12 on linux)" generated="2025-07-17T12:40:09.542323" rpa="false" schemaversion="5">
+<suite id="s1" name="Drpdown" source="/home/lenovo/PycharmProjects/robot_frameprac/automation/drpdown.robot">
+<test id="s1-t1" name="RadioButton and Checkbox" line="12">
+<kw name="Perform Click on Button">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-07-17T12:40:09.664456" level="INFO">Opening browser 'Chrome' to base url 'https://training.qaonlinetraining.com/testPage.php'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-07-17T12:40:09.664200" elapsed="3.012033"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-07-17T12:40:12.676719" elapsed="0.015659"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-07-17T12:40:22.693364" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-07-17T12:40:12.692681" elapsed="10.001327"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-17T12:40:22.695945" level="INFO">Clicking element 'xpath:/html/body/form/input[5]'.</msg>
+<arg>xpath:/html/body/form/input[5]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-17T12:40:22.694804" elapsed="0.074545"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-17T12:40:22.770003" level="INFO">Clicking element 'xpath:/html/body/form/input[9]'.</msg>
+<arg>xpath:/html/body/form/input[9]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-17T12:40:22.769645" elapsed="0.039825"/>
+</kw>
+<status status="PASS" start="2025-07-17T12:40:09.663443" elapsed="13.146176"/>
+</kw>
+<status status="PASS" start="2025-07-17T12:40:09.662691" elapsed="13.147137"/>
+</test>
+<test id="s1-t2" name="Dropdown elements" line="15">
+<kw name="Select Value">
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-07-17T12:40:22.811039" level="INFO">Selecting options from selection list 'country' by label Ethiopia.</msg>
+<arg>country</arg>
+<arg>Ethiopia</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-07-17T12:40:22.810754" elapsed="0.060031"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-07-17T12:40:32.871653" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-07-17T12:40:22.871102" elapsed="10.000846"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-17T12:40:32.872949" level="INFO">Clicking element 'name:submit'.</msg>
+<arg>name:submit</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-17T12:40:32.872432" elapsed="1.196872"/>
+</kw>
+<status status="PASS" start="2025-07-17T12:40:22.810460" elapsed="11.259182"/>
+</kw>
+<status status="PASS" start="2025-07-17T12:40:22.810037" elapsed="11.260192"/>
+</test>
+<test id="s1-t3" name="Alert Test" line="18">
+<kw name="Alert click">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-17T12:40:34.074522" level="INFO">Clicking element 'id:alert'.</msg>
+<arg>id:alert</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-17T12:40:34.073760" elapsed="0.066389"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2025-07-17T12:40:34.140546" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>accept</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2025-07-17T12:40:34.140366" elapsed="0.015033"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-07-17T12:40:44.155965" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-07-17T12:40:34.155597" elapsed="10.000678"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-17T12:40:44.157223" level="INFO">Clicking element 'id:confirm'.</msg>
+<arg>id:confirm</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-17T12:40:44.156702" elapsed="0.074805"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2025-07-17T12:40:44.231850" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>dismiss</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2025-07-17T12:40:44.231691" elapsed="0.013487"/>
+</kw>
+<status status="PASS" start="2025-07-17T12:40:34.072651" elapsed="10.172651"/>
+</kw>
+<status status="PASS" start="2025-07-17T12:40:34.071168" elapsed="10.174340"/>
+</test>
+<status status="PASS" start="2025-07-17T12:40:09.543026" elapsed="34.703065"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Drpdown" id="s1" pass="3" fail="0" skip="0">Drpdown</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
